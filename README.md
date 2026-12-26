@@ -1,10 +1,10 @@
-# 🌐 Iris 360 for Forge Neo
+# 🌐 Iris 360 for Forge
 
 <div align="center">
 
 [![Forge Neo](https://img.shields.io/badge/Forge-Neo-blue)](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)
 [![Gradio](https://img.shields.io/badge/Gradio-4.40-orange)](https://gradio.app/)
-[![Version](https://img.shields.io/badge/Version-0.1.0-brightgreen)](https://github.com/eduardoabreu81/iris-360-forge-neo)
+[![Version](https://img.shields.io/badge/Version-0.1.0-brightgreen)](https://github.com/eduardoabreu81/iris-360-forge)
 [![License](https://img.shields.io/badge/License-AGPL--3.0-green.svg)](LICENSE)
 
 > **Extension for [Stable Diffusion WebUI Forge - Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)**
@@ -70,12 +70,12 @@ Generate seamless 360° panoramas with **[Iris 360](https://huggingface.co/speri
 
 1. Open Forge Neo
 2. Go to **Extensions** → **Install from URL**
-3. Paste: `https://github.com/eduardoabreu81/iris-360-forge-neo`
+3. Paste: `https://github.com/eduardoabreu81/iris-360-forge`
 4. Click **Install** and restart the WebUI
 5. Download the **[Iris-360-fast](https://huggingface.co/speridlabs/iris-360/tree/main/Iris-360-fast)** or **[Iris-360-dev](https://huggingface.co/speridlabs/iris-360/tree/main/Iris-360-dev)** folder (18.2 GB each) and turn it into one checkpoint with the script that comes with this extension. Run it from the Forge Neo folder:
 
 ```
-python extensions/iris-360-forge-neo/tools/convert_iris_360.py <the Iris-360-fast folder> models/Stable-diffusion/iris-360-fast_bf16.safetensors
+python extensions/iris-360-forge/tools/convert_iris_360.py <the Iris-360-fast folder> models/Stable-diffusion/iris-360-fast_bf16.safetensors
 ```
 
 6. Place the other files in the usual folders:
@@ -139,7 +139,7 @@ AGPL-3.0 - see [LICENSE](LICENSE). It covers this extension only. The Iris 360 w
 
 Made with ❤️ for the Stable Diffusion community
 
-**[📖 Wiki](https://github.com/eduardoabreu81/iris-360-forge-neo/wiki)** • **[Report Bug](https://github.com/eduardoabreu81/iris-360-forge-neo/issues)** • **[Request Feature](https://github.com/eduardoabreu81/iris-360-forge-neo/issues)** • **[Discussions](https://github.com/eduardoabreu81/iris-360-forge-neo/discussions)** • **[☕ Ko-fi](https://ko-fi.com/eduardoabreu81)**
+**[📖 Wiki](https://github.com/eduardoabreu81/iris-360-forge/wiki)** • **[Report Bug](https://github.com/eduardoabreu81/iris-360-forge/issues)** • **[Request Feature](https://github.com/eduardoabreu81/iris-360-forge/issues)** • **[Discussions](https://github.com/eduardoabreu81/iris-360-forge/discussions)** • **[☕ Ko-fi](https://ko-fi.com/eduardoabreu81)**
 
 <sub>More Forge Neo extensions at <a href="https://eduardoabreu81.github.io/">eduardoabreu81.github.io</a></sub>
 
