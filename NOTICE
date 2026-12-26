@@ -1,0 +1,12 @@
+Iris 360 for Forge Neo
+Copyright 2026 eduardoabreu81
+
+This extension is licensed under the GNU Affero General Public License v3.0 (see LICENSE).
+
+It runs Iris 360 by SperidLabs (https://huggingface.co/speridlabs/iris-360). No code and no weights of that project
+are part of this repository: the schedules, the prompt template and the seam were written for this extension to follow
+the settings the model was trained with.
+
+The model weights are derived from FLUX.2 [klein] Base 9B by Black Forest Labs. They are distributed by their authors
+under the Iris 360 DEV Noncommercial Open Weights License and the FLUX Non-Commercial License, which also apply to the
+checkpoints made with tools/convert_iris_360.py.

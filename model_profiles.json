@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "profiles": [
+    {"preset": "iris_360", "name": "Fast", "values": {"sampler": "Euler", "scheduler": "Iris 360 Fast", "steps": 8, "cfg": 1.0}},
+    {"preset": "iris_360", "name": "Dev", "values": {"sampler": "Euler", "scheduler": "Iris 360", "steps": 50, "cfg": 1.0}}
+  ]
+}
