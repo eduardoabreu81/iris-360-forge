@@ -98,6 +98,8 @@ python extensions/iris-360-forge/tools/convert_iris_360.py <the Iris-360-fast fo
 
 > [!Note]
 > The original files do not load without this step. The script copies the weights without changing their values, and needs only Python and free disk space for the new file.
+>
+> Every step in detail, with the download command: **[Installation guide](https://github.com/eduardoabreu81/iris-360-forge/wiki/Installation)**.
 
 ---
 
