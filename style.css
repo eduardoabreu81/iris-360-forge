@@ -1,0 +1,64 @@
+/* Iris 360 for Forge: the 360° viewer */
+
+.iris360-viewer {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    background: #111;
+    outline: none;
+}
+
+.iris360-viewer.iris360-visible {
+    display: block;
+}
+
+.iris360-canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+    cursor: grab;
+    touch-action: none;
+}
+
+.iris360-canvas:active {
+    cursor: grabbing;
+}
+
+.iris360-bar {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 8px;
+}
+
+.iris360-control,
+.iris360-message {
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: rgba(17, 17, 17, 0.8);
+    color: #f2f2f2;
+    font: 14px/1.4 system-ui, sans-serif;
+}
+
+.iris360-control {
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    cursor: pointer;
+}
+
+.iris360-control:hover {
+    background: #333;
+}
+
+.iris360-control:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+}
+
+.iris360-message {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    pointer-events: none;
+}

@@ -36,6 +36,7 @@ Generate seamless 360° panoramas with **[Iris 360](https://huggingface.co/speri
 
 - **Text to panorama** - the Iris 360 **Fast** and **Dev** models in txt2img
 - **Left and right edges that meet** - every panorama is closed before it is saved
+- **360° viewer** - look around inside the panorama without leaving the WebUI
 - **Iris 360 UI preset** - size, sampler, schedule, steps and CFG in one click
 
 ---
@@ -52,6 +53,12 @@ Generate seamless 360° panoramas with **[Iris 360](https://huggingface.co/speri
 
 - The model paints a little past the right edge, and the extension blends that strip into the left one
 - PNG files are marked as 360° photos, so viewers that read this information open them as a panorama
+
+### 👀 360° Viewer
+
+- Select a panorama in the gallery of **txt2img** or **Extras** and click **🌐** below it
+- Drag to look around and scroll to zoom, or use the arrow keys, **+** and **-**. **F** is full screen, **Esc** closes
+- The button shows up for any image exactly twice as wide as tall, from 1024 pixels wide
 
 ### 🎛️ Iris 360 Accordion
 
@@ -108,7 +115,7 @@ The UI preset starts with the **Fast** values. With **Schedule type** on **Autom
 - Describe the place, not the format: words such as "360 panorama" are already added for you
 - The model was made for **3200x1600**. Other sizes must be twice as wide as tall, with a width from 1024 to 8192 in steps of 32
 - **Iris 360 Fast** works only with 8 steps. For another number of steps, use **Iris 360**
-- To see the panorama as a place, open the PNG in any 360° photo viewer
+- To see the panorama as a place, click **🌐** below the gallery, or open the PNG in any 360° photo viewer
 - Before uninstalling, switch the UI preset to another one
 
 ---
