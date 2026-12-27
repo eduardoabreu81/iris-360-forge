@@ -39,6 +39,8 @@ Generate seamless 360° panoramas with **[Iris 360](https://huggingface.co/speri
 - **360° viewer** - look around inside the panorama without leaving the WebUI
 - **Iris 360 UI preset** - size, sampler, schedule, steps and CFG in one click
 
+Full version history: [Changelog](https://github.com/eduardoabreu81/iris-360-forge/wiki/Changelog) on the wiki.
+
 ---
 
 ## 🎯 Features
