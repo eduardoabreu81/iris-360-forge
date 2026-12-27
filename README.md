@@ -116,6 +116,7 @@ The UI preset starts with the **Fast** values. With **Schedule type** on **Autom
 - The model was made for **3200x1600**. Other sizes must be twice as wide as tall, with a width from 1024 to 8192 in steps of 32
 - **Iris 360 Fast** works only with 8 steps. For another number of steps, use **Iris 360**
 - To see the panorama as a place, click **🌐** below the gallery, or open the PNG in any 360° photo viewer
+- In my tests with the graphics memory limited to 8 GB, the 3200x1600 panorama still came out, because Forge Neo keeps most of the model in system memory. That took more than 32 GB of RAM with the full `qwen_3_8b` text encoder
 - Before uninstalling, switch the UI preset to another one
 
 ---
