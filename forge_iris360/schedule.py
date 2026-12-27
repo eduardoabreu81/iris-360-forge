@@ -26,6 +26,16 @@ def _sigmas(steps, nodes, device):
     return torch.cat((shifted, shifted.new_zeros(1))).to(torch.float32).to(device or "cpu")
 
 
+def timestep(sigma):
+    """The step as the transformer is told it: rounded to 16 bits, 0-1000 to 0-1 and back, as in the diffusers
+    pipelines (993.26 becomes 992). Forge passes the exact number, and the panorama then drifts away from the one the
+    model's own code makes."""
+    import torch
+
+    rounded = (sigma * 1000).to(torch.bfloat16) / 1000
+    return (rounded * 1000).float() / 1000
+
+
 def sigmas(n, sigma_min=None, sigma_max=None, device=None):
     return _sigmas(n, None, device)
 

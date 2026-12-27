@@ -34,6 +34,8 @@ class Flux2K9B:
 class Flux2:
     def __init__(self, config, components):
         self.use_shift = True
+        model = types.SimpleNamespace(predictor=types.SimpleNamespace(timestep=lambda sigma: sigma))
+        self.forge_objects = types.SimpleNamespace(unet=types.SimpleNamespace(model=model), vae=VAE())
 
 
 class Scheduler:
@@ -115,9 +117,7 @@ class TestPatches(unittest.TestCase):
         return self.patches.Iris360({"iris360_variant": variant, "hidden_size": 4096})
 
     def engine(self):
-        engine = self.patches.Iris360Engine(self.guess(), {})
-        engine.forge_objects = types.SimpleNamespace(vae=VAE())
-        return engine
+        return self.patches.Iris360Engine(self.guess(), {})
 
     def test_only_a_marked_flux2_is_an_iris_360(self):
         detect = self.detection.detect_unet_config
@@ -157,6 +157,10 @@ class TestPatches(unittest.TestCase):
         self.assertEqual(self.guess().sampling_settings, {"shift": 3.0})
         self.assertEqual(self.guess("dev").unet_config, {"hidden_size": 4096})
         self.assertFalse(self.engine().use_shift)
+
+    def test_the_rounded_timestep(self):
+        told = self.engine().forge_objects.unet.model.predictor.timestep(torch.tensor([0.970389]))
+        self.assertAlmostEqual(told.item(), 0.972, places=6)
 
     def test_engine_refuses(self):
         engine = self.engine()

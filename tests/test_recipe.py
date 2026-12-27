@@ -29,6 +29,11 @@ class TestSchedule(unittest.TestCase):
         t = 0.5  # step 25 of 50 sits at 0.5 before the shift
         self.assertAlmostEqual(sigmas[25].item(), math.exp(3) / (math.exp(3) + 1 / t - 1), places=6)
 
+    def test_timestep_is_rounded_as_the_model_saw_it(self):
+        told = schedule.timestep(schedule.fast_sigmas(8)) * 1000
+        self.assertEqual([round(t, 2) for t in told.tolist()], [1000, 992, 984, 972, 940, 876, 732, 456, 0])
+        self.assertEqual(told.dtype, torch.float32)
+
     def test_fast_is_eight_steps(self):
         with self.assertRaisesRegex(ValueError, "8 steps, not 20"):
             schedule.fast_sigmas(20)

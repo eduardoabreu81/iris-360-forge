@@ -7,7 +7,7 @@ from backend import memory_management
 from backend.args import dynamic_args
 from backend.diffusion_engine.flux2 import Flux2
 
-from .. import geometry
+from .. import geometry, schedule
 from .model import Iris360
 
 # The memory a whole decode needs, per latent cell and byte of the VAE's type: 27.4 GiB for a 3200x1600 panorama in
@@ -31,6 +31,7 @@ class Iris360Engine(Flux2):
         # the shift is part of the schedule and never the user's: without this Forge would replace it with the
         # Shift slider's value
         self.use_shift = False
+        self.forge_objects.unet.model.predictor.timestep = schedule.timestep
 
     def fix_dimensions(self, width, height):
         """Forge calls this before every generation. It refuses what the model cannot do here and not in the script,
